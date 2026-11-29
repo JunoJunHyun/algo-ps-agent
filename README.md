@@ -6,16 +6,17 @@
 
 ## 📊 학습 현황 & AI 취약점 진단
 
-- **총 해결 문제:** `5문제` (`Python` 4 · `C++` 1)
-- **유형별 분포:** `String` 2 · `Implementation` 2 · `Brute_Force` 1
-- **현재 취약 영역 TOP 2:** **Python-Implementation** (8pt), **C++-String** (5pt)
-- **마지막 동기화:** `2026-11-28`
+- **총 해결 문제:** `6문제` (`Python` 5 · `C++` 1)
+- **유형별 분포:** `String` 2 · `Brute_Force` 2 · `Implementation` 2
+- **현재 취약 영역 TOP 2:** **Python-Implementation** (8pt), **Python-Brute_Force** (6pt)
+- **마지막 동기화:** `2026-11-29`
 
 ### ⏰ 3일 주기 백지 재풀이 알리미
 - 🚨 **오늘 복습!** | [신규아이디추천](https://school.programmers.co.kr/learn/courses/30/lessons/72410) (`C++` / `String`) — 통과 후 `python run.py 72410 --review-done`
-- 📅 2026-11-29 예정 | [중요한단어를스포방지](https://school.programmers.co.kr/learn/courses/30/lessons/468370) (`Python` / `String`) — 통과 후 `python run.py 468370 --review-done`
+- 🚨 **오늘 복습!** | [중요한단어를스포방지](https://school.programmers.co.kr/learn/courses/30/lessons/468370) (`Python` / `String`) — 통과 후 `python run.py 468370 --review-done`
 - 📅 2026-11-30 예정 | [택배상자꺼내기](https://school.programmers.co.kr/learn/courses/30/lessons/389478) (`Python` / `Implementation`) — 통과 후 `python run.py 389478 --review-done`
 - 📅 2026-12-01 예정 | [유연근무제](https://school.programmers.co.kr/learn/courses/30/lessons/388351) (`Python` / `Implementation`) — 통과 후 `python run.py 388351 --review-done`
+- 📅 2026-12-02 예정 | [공원](https://school.programmers.co.kr/learn/courses/30/lessons/340198) (`Python` / `Brute_Force`) — 통과 후 `python run.py 340198 --review-done`
 
 ---
 
@@ -23,6 +24,7 @@
 
 | 언어 | 유형 | 난이도 | 문제 | 상세 리뷰 | 핵심 한 줄 요약 (Comment) | 푼 날짜 | 복습 상태 |
 | :---: | :--- | :---: | :--- | :---: | :--- | :---: | :---: |
+| Python | Brute_Force | Lv.1 | [공원](https://school.programmers.co.kr/learn/courses/30/lessons/340198) | [리뷰](./solutions/Brute_Force/공원_340198_python.md) | 내림차순 정렬 후 정사각형 탐색 | 2026-11-29 | 🔴 대기 (12-02) |
 | Python | Implementation | Lv.1 | [유연근무제](https://school.programmers.co.kr/learn/courses/30/lessons/388351) | [리뷰](./solutions/Implementation/유연근무제_388351_python.md) | 분 단위 변환 및 주말 제외 탐색 | 2026-11-28 | 🔴 대기 (12-01) |
 | Python | Implementation | Lv.1 | [택배상자꺼내기](https://school.programmers.co.kr/learn/courses/30/lessons/389478) | [리뷰](./solutions/Implementation/택배상자꺼내기_389478_python.md) | 지그재그 열 좌표 계산 카운트 | 2026-11-27 | 🔴 대기 (11-30) |
 | Python | String | Lv.1 | [중요한단어를스포방지](https://school.programmers.co.kr/learn/courses/30/lessons/468370) | [리뷰](./solutions/String/중요한단어를스포방지_468370_python.md) | 구간 인덱스 매핑 및 공개순 판별 | 2026-11-26 | 🔴 대기 (11-29) |

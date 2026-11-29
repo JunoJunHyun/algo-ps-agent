@@ -94,5 +94,24 @@
       "굿노트 손필기 생략 (코드 직구현 풀이)",
       "출근 희망 시각이 855(8시 55분)일 때 단순 정수 덧셈(+10 -> 865)이 아닌 60진법 시·분 올림(905) 처리와 startday 기준 주말 모듈러 연산이 핵심임."
     ]
+  },
+  {
+    "problem_id": "340198",
+    "title": "공원",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/340198",
+    "language": "Python",
+    "category": "Brute_Force",
+    "level": "Lv.1",
+    "comment": "내림차순 정렬 후 정사각형 탐색",
+    "md_path": "solutions/Brute_Force/공원_340198_python.md",
+    "solved_date": "2026-11-29",
+    "assisted": true,
+    "review_status": "pending",
+    "review_due": "2026-12-02",
+    "review_done_date": null,
+    "weak_points": [
+      "굿노트 손필기 생략 (코드 직구현 풀이)",
+      "공원이 정사각형이 아닌 직사각형(rows != cols)일 수 있으므로 행과 열의 경계를 각각 rows - size + 1, cols - size + 1로 분리해 인덱스 초과를 방지해야 함."
+    ]
   }
 ]
