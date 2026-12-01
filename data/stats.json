@@ -132,5 +132,24 @@
       "굿노트 손필기 생략 (코드 직구현 풀이)",
       "첫 달 금액(start)이 이미 70 이상인 경우(예: 75) 첫 번째 while문(money < 70)을 건너뛰고 즉시 두 번째 while문(money < 100)으로 진입하는 경계 조건을 처리함."
     ]
+  },
+  {
+    "problem_id": "276013",
+    "title": "Python개발자찾기",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/276013",
+    "language": "SQL",
+    "category": "SELECT",
+    "level": "Lv.1",
+    "comment": "IN 연산자로 다중 컬럼 조건 조회",
+    "md_path": "sql/SELECT/Python개발자찾기_276013_sql.md",
+    "solved_date": "2026-12-01",
+    "assisted": true,
+    "review_status": "pending",
+    "review_due": "2026-12-04",
+    "review_done_date": null,
+    "weak_points": [
+      "굿노트 손필기 생략 (코드 직구현 풀이)",
+      "테이블 정의 순서(FIRST_NAME, LAST_NAME, EMAIL)와 출력 요구 순서(ID, EMAIL, FIRST_NAME, LAST_NAME)가 다르므로 SELECT 절 컬럼 배치를 주의해야 함."
+    ]
   }
 ]
