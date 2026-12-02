@@ -9,14 +9,14 @@
 - **총 해결 문제:** `8문제` (`Python` 5 · `C++` 2 · `SQL` 1)
 - **유형별 분포:** `Implementation` 3 · `String` 2 · `Brute_Force` 2 · `SELECT` 1
 - **현재 취약 영역 TOP 2:** **Python-Implementation** (8pt), **Python-Brute_Force** (6pt)
-- **마지막 동기화:** `2026-12-01`
+- **마지막 동기화:** `2026-12-02`
 
 ### ⏰ 3일 주기 백지 재풀이 알리미
 - 🚨 **오늘 복습!** | [신규아이디추천](https://school.programmers.co.kr/learn/courses/30/lessons/72410) (`C++` / `String`) — 통과 후 `python run.py 72410 --review-done`
 - 🚨 **오늘 복습!** | [중요한단어를스포방지](https://school.programmers.co.kr/learn/courses/30/lessons/468370) (`Python` / `String`) — 통과 후 `python run.py 468370 --review-done`
 - 🚨 **오늘 복습!** | [택배상자꺼내기](https://school.programmers.co.kr/learn/courses/30/lessons/389478) (`Python` / `Implementation`) — 통과 후 `python run.py 389478 --review-done`
 - 🚨 **오늘 복습!** | [유연근무제](https://school.programmers.co.kr/learn/courses/30/lessons/388351) (`Python` / `Implementation`) — 통과 후 `python run.py 388351 --review-done`
-- 📅 2026-12-02 예정 | [공원](https://school.programmers.co.kr/learn/courses/30/lessons/340198) (`Python` / `Brute_Force`) — 통과 후 `python run.py 340198 --review-done`
+- 🚨 **오늘 복습!** | [공원](https://school.programmers.co.kr/learn/courses/30/lessons/340198) (`Python` / `Brute_Force`) — 통과 후 `python run.py 340198 --review-done`
 - 📅 2026-12-04 예정 | [Python개발자찾기](https://school.programmers.co.kr/learn/courses/30/lessons/276013) (`SQL` / `SELECT`) — 통과 후 `python run.py 276013 --review-done`
 
 ---
