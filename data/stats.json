@@ -151,5 +151,24 @@
       "굿노트 손필기 생략 (코드 직구현 풀이)",
       "테이블 정의 순서(FIRST_NAME, LAST_NAME, EMAIL)와 출력 요구 순서(ID, EMAIL, FIRST_NAME, LAST_NAME)가 다르므로 SELECT 절 컬럼 배치를 주의해야 함."
     ]
+  },
+  {
+    "problem_id": "178871",
+    "title": "달리기경주",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/178871",
+    "language": "C++",
+    "category": "Implementation",
+    "level": "Lv.1",
+    "comment": "해시맵 등수 매핑 및 스왑 구현",
+    "md_path": "solutions/Implementation/달리기경주_178871_cpp.md",
+    "solved_date": "2026-12-02",
+    "assisted": true,
+    "review_status": "pending",
+    "review_due": "2026-12-05",
+    "review_done_date": null,
+    "weak_points": [
+      "굿노트 손필기 생략 (코드 직구현 풀이)",
+      "callings 길이가 최대 1,000,000이고 players 길이가 50,000이므로 매번 선형 탐색(O(N))하면 시간 초과가 발생해 해시맵 기반 O(1) 조회가 필수적임."
+    ]
   }
 ]
