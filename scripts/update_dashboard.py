@@ -43,7 +43,7 @@ def build_readme():
         elif status == "done":
             re_col = f"🟢 완료 ({(s.get('review_done_date') or '')[5:]})"
         else:
-            re_col = "⚪ 자력"
+            re_col = "🟢 완료"
 
         clean_comment = s["comment"].replace("|", "/")
         row = (

@@ -91,7 +91,7 @@ def save_from_clipboard(problem_id: str, assisted: bool):
     md_rel_path = f"{base_folder}/{result.category}/{result.problem_title}_{problem_id}_{tag}.md"
     md_path = BASE_DIR / md_rel_path
 
-    re_badge = f"🔴 복습 대기 ({review_due} 예정)" if assisted else "⚪ 자력 완료"
+    re_badge = f"🔴 복습 대기 ({review_due} 예정)" if assisted else "🟢 완료 완료"
     design_md = "\n".join(f"- {x}" for x in result.design_summary)
     gap_md = "\n".join(f"- {x}" for x in result.gap_analysis)
     tips_md = "\n".join(f"- {x}" for x in result.lang_tips)

@@ -8,17 +8,11 @@
 
 - **총 해결 문제:** `9문제` (`Python` 5 · `C++` 3 · `SQL` 1)
 - **유형별 분포:** `Implementation` 4 · `String` 2 · `Brute_Force` 2 · `SELECT` 1
-- **현재 취약 영역 TOP 2:** **Python-Implementation** (8pt), **Python-Brute_Force** (6pt)
+- **현재 취약 영역 TOP 2:** **Python-Brute_Force** (4pt), **Python-Implementation** (4pt)
 - **마지막 동기화:** `2026-12-02`
 
 ### ⏰ 3일 주기 백지 재풀이 알리미
-- 🚨 **오늘 복습!** | [신규아이디추천](https://school.programmers.co.kr/learn/courses/30/lessons/72410) (`C++` / `String`) — 통과 후 `python run.py 72410 --review-done`
-- 🚨 **오늘 복습!** | [중요한단어를스포방지](https://school.programmers.co.kr/learn/courses/30/lessons/468370) (`Python` / `String`) — 통과 후 `python run.py 468370 --review-done`
-- 🚨 **오늘 복습!** | [택배상자꺼내기](https://school.programmers.co.kr/learn/courses/30/lessons/389478) (`Python` / `Implementation`) — 통과 후 `python run.py 389478 --review-done`
-- 🚨 **오늘 복습!** | [유연근무제](https://school.programmers.co.kr/learn/courses/30/lessons/388351) (`Python` / `Implementation`) — 통과 후 `python run.py 388351 --review-done`
-- 🚨 **오늘 복습!** | [공원](https://school.programmers.co.kr/learn/courses/30/lessons/340198) (`Python` / `Brute_Force`) — 통과 후 `python run.py 340198 --review-done`
-- 📅 2026-12-04 예정 | [Python개발자찾기](https://school.programmers.co.kr/learn/courses/30/lessons/276013) (`SQL` / `SELECT`) — 통과 후 `python run.py 276013 --review-done`
-- 📅 2026-12-05 예정 | [달리기경주](https://school.programmers.co.kr/learn/courses/30/lessons/178871) (`C++` / `Implementation`) — 통과 후 `python run.py 178871 --review-done`
+- 🎉 현재 밀린 복습 대기가 없습니다.
 
 ---
 
@@ -26,15 +20,15 @@
 
 | 언어 | 유형 | 난이도 | 문제 | 상세 리뷰 | 핵심 한 줄 요약 (Comment) | 푼 날짜 | 복습 상태 |
 | :---: | :--- | :---: | :--- | :---: | :--- | :---: | :---: |
-| C++ | Implementation | Lv.1 | [달리기경주](https://school.programmers.co.kr/learn/courses/30/lessons/178871) | [리뷰](./solutions/Implementation/달리기경주_178871_cpp.md) | 해시맵 등수 매핑 및 스왑 구현 | 2026-12-02 | 🔴 대기 (12-05) |
-| SQL | SELECT | Lv.1 | [Python개발자찾기](https://school.programmers.co.kr/learn/courses/30/lessons/276013) | [리뷰](./sql/SELECT/Python개발자찾기_276013_sql.md) | IN 연산자로 다중 컬럼 조건 조회 | 2026-12-01 | 🔴 대기 (12-04) |
-| C++ | Implementation | Lv.0 | [저축](https://school.programmers.co.kr/learn/courses/30/lessons/250130) | [리뷰](./solutions/Implementation/저축_250130_cpp.md) | 구간별 while문 누적합 구현 | 2026-11-30 | ⚪ 자력 |
-| Python | Brute_Force | Lv.1 | [공원](https://school.programmers.co.kr/learn/courses/30/lessons/340198) | [리뷰](./solutions/Brute_Force/공원_340198_python.md) | 내림차순 정렬 후 정사각형 탐색 | 2026-11-29 | 🔴 대기 (12-02) |
-| Python | Implementation | Lv.1 | [유연근무제](https://school.programmers.co.kr/learn/courses/30/lessons/388351) | [리뷰](./solutions/Implementation/유연근무제_388351_python.md) | 분 단위 변환 및 주말 제외 탐색 | 2026-11-28 | 🔴 대기 (12-01) |
-| Python | Implementation | Lv.1 | [택배상자꺼내기](https://school.programmers.co.kr/learn/courses/30/lessons/389478) | [리뷰](./solutions/Implementation/택배상자꺼내기_389478_python.md) | 지그재그 열 좌표 계산 카운트 | 2026-11-27 | 🔴 대기 (11-30) |
-| Python | String | Lv.1 | [중요한단어를스포방지](https://school.programmers.co.kr/learn/courses/30/lessons/468370) | [리뷰](./solutions/String/중요한단어를스포방지_468370_python.md) | 구간 인덱스 매핑 및 공개순 판별 | 2026-11-26 | 🔴 대기 (11-29) |
-| Python | Brute_Force | Lv.1 | [노란불신호등](https://school.programmers.co.kr/learn/courses/30/lessons/468371) | [리뷰](./solutions/Brute_Force/노란불신호등_468371_python.md) | 주기 최소공배수 범위 완전탐색 | 2026-11-25 | ⚪ 자력 |
-| C++ | String | Lv.1 | [신규아이디추천](https://school.programmers.co.kr/learn/courses/30/lessons/72410) | [리뷰](./solutions/String/신규아이디추천_72410_cpp.md) | 정규표현식 활용 7단계 문자열 처리 | 2026-11-24 | 🔴 대기 (11-27) |
+| C++ | Implementation | Lv.1 | [달리기경주](https://school.programmers.co.kr/learn/courses/30/lessons/178871) | [리뷰](./solutions/Implementation/달리기경주_178871_cpp.md) | 해시맵 등수 매핑 및 스왑 구현 | 2026-12-02 | 🟢 완료 |
+| SQL | SELECT | Lv.1 | [Python개발자찾기](https://school.programmers.co.kr/learn/courses/30/lessons/276013) | [리뷰](./sql/SELECT/Python개발자찾기_276013_sql.md) | IN 연산자로 다중 컬럼 조건 조회 | 2026-12-01 | 🟢 완료 |
+| C++ | Implementation | Lv.0 | [저축](https://school.programmers.co.kr/learn/courses/30/lessons/250130) | [리뷰](./solutions/Implementation/저축_250130_cpp.md) | 구간별 while문 누적합 구현 | 2026-11-30 | 🟢 완료 |
+| Python | Brute_Force | Lv.1 | [공원](https://school.programmers.co.kr/learn/courses/30/lessons/340198) | [리뷰](./solutions/Brute_Force/공원_340198_python.md) | 내림차순 정렬 후 정사각형 탐색 | 2026-11-29 | 🟢 완료 |
+| Python | Implementation | Lv.1 | [유연근무제](https://school.programmers.co.kr/learn/courses/30/lessons/388351) | [리뷰](./solutions/Implementation/유연근무제_388351_python.md) | 분 단위 변환 및 주말 제외 탐색 | 2026-11-28 | 🟢 완료 |
+| Python | Implementation | Lv.1 | [택배상자꺼내기](https://school.programmers.co.kr/learn/courses/30/lessons/389478) | [리뷰](./solutions/Implementation/택배상자꺼내기_389478_python.md) | 지그재그 열 좌표 계산 카운트 | 2026-11-27 | 🟢 완료 |
+| Python | String | Lv.1 | [중요한단어를스포방지](https://school.programmers.co.kr/learn/courses/30/lessons/468370) | [리뷰](./solutions/String/중요한단어를스포방지_468370_python.md) | 구간 인덱스 매핑 및 공개순 판별 | 2026-11-26 | 🟢 완료 |
+| Python | Brute_Force | Lv.1 | [노란불신호등](https://school.programmers.co.kr/learn/courses/30/lessons/468371) | [리뷰](./solutions/Brute_Force/노란불신호등_468371_python.md) | 주기 최소공배수 범위 완전탐색 | 2026-11-25 | 🟢 완료 |
+| C++ | String | Lv.1 | [신규아이디추천](https://school.programmers.co.kr/learn/courses/30/lessons/72410) | [리뷰](./solutions/String/신규아이디추천_72410_cpp.md) | 정규표현식 활용 7단계 문자열 처리 | 2026-11-24 | 🟢 완료 |
 
 ---
 
