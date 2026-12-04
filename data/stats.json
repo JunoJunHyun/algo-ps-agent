@@ -169,5 +169,24 @@
       "굿노트 손필기 생략 (코드 직구현 풀이)",
       "시각이 1초부터 시작하므로 0-based 인덱스(t)로 탐색 후 t + 1을 반환해야 하며, 전체 주기의 LCM 이내에 해가 없으면 이후 패턴이 반복되므로 -1을 반환함."
     ]
+  },
+  {
+    "problem_id": "301646",
+    "title": "특정형질을가지는대장균찾기",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/301646",
+    "language": "SQL",
+    "category": "SELECT",
+    "level": "Lv.1",
+    "comment": "비트 연산(&)으로 형질 필터링",
+    "md_path": "sql/SELECT/특정형질을가지는대장균찾기_301646_sql.md",
+    "solved_date": "2026-12-04",
+    "assisted": false,
+    "review_status": "self_solved",
+    "review_due": null,
+    "review_done_date": null,
+    "weak_points": [
+      "굿노트 손필기 생략 (코드 직구현 풀이)",
+      "비트 AND 연산(&)은 비교 연산자(=, >)보다 우선순위가 낮으므로 반드시 (GENOTYPE & 2) = 0처럼 괄호로 감싸야 의도대로 동작함."
+    ]
   }
 ]
