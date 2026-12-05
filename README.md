@@ -9,7 +9,7 @@
 - **총 해결 문제:** `10문제` (`Python` 5 · `C++` 3 · `SQL` 2)
 - **유형별 분포:** `Implementation` 4 · `String` 2 · `Brute_Force` 2 · `SELECT` 2
 - **현재 취약 영역 TOP 2:** **Python-Brute_Force** (4pt), **Python-Implementation** (4pt)
-- **마지막 동기화:** `2026-12-04`
+- **마지막 동기화:** `2026-12-05`
 
 ### ⏰ 3일 주기 백지 재풀이 알리미
 - 🎉 현재 밀린 복습 대기가 없습니다.
