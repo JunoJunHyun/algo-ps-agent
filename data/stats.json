@@ -188,5 +188,24 @@
       "굿노트 손필기 생략 (코드 직구현 풀이)",
       "비트 AND 연산(&)은 비교 연산자(=, >)보다 우선순위가 낮으므로 반드시 (GENOTYPE & 2) = 0처럼 괄호로 감싸야 의도대로 동작함."
     ]
+  },
+  {
+    "problem_id": "258712",
+    "title": "가장많이받은선물",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/258712",
+    "language": "C++",
+    "category": "Implementation",
+    "level": "Lv.1",
+    "comment": "2차원 배열 선물 지수 시뮬레이션",
+    "md_path": "solutions/Implementation/가장많이받은선물_258712_cpp.md",
+    "solved_date": "2026-12-06",
+    "assisted": false,
+    "review_status": "self_solved",
+    "review_due": null,
+    "review_done_date": null,
+    "weak_points": [
+      "굿노트 손필기 생략 (코드 직구현 풀이)",
+      "선물 기록이 없는 경우(0 대 0)와 주고받은 횟수가 같은 경우 모두 선물 지수 비교로 분기되며, 지수까지 같으면 아무도 선물을 받지 않도록 처리함."
+    ]
   }
 ]
