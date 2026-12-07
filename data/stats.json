@@ -207,5 +207,24 @@
       "굿노트 손필기 생략 (코드 직구현 풀이)",
       "선물 기록이 없는 경우(0 대 0)와 주고받은 횟수가 같은 경우 모두 선물 지수 비교로 분기되며, 지수까지 같으면 아무도 선물을 받지 않도록 처리함."
     ]
+  },
+  {
+    "problem_id": "176963",
+    "title": "추억점수",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/176963",
+    "language": "C++",
+    "category": "Implementation",
+    "level": "Lv.1",
+    "comment": "해시맵 점수 매핑 및 사진별 합산",
+    "md_path": "solutions/Implementation/추억점수_176963_cpp.md",
+    "solved_date": "2026-12-07",
+    "assisted": false,
+    "review_status": "self_solved",
+    "review_due": null,
+    "review_done_date": null,
+    "weak_points": [
+      "굿노트 손필기 생략 (코드 직구현 풀이)",
+      "그리움 점수가 없는 인물을 조회할 때 map[person]으로 직접 접근하면 기본값(0) 원소가 불필요하게 삽입되므로 find()로 존재 여부를 먼저 확인해야 함."
+    ]
   }
 ]
