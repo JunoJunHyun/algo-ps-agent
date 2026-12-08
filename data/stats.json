@@ -226,5 +226,24 @@
       "굿노트 손필기 생략 (코드 직구현 풀이)",
       "그리움 점수가 없는 인물을 조회할 때 map[person]으로 직접 접근하면 기본값(0) 원소가 불필요하게 삽입되므로 find()로 존재 여부를 먼저 확인해야 함."
     ]
+  },
+  {
+    "problem_id": "164673",
+    "title": "조건에부합하는중고거래댓글조회하기",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/164673",
+    "language": "SQL",
+    "category": "SELECT",
+    "level": "Lv.1",
+    "comment": "JOIN 및 날짜 포맷 조건 조회",
+    "md_path": "sql/SELECT/조건에부합하는중고거래댓글조회하기_164673_sql.md",
+    "solved_date": "2026-12-08",
+    "assisted": false,
+    "review_status": "self_solved",
+    "review_due": null,
+    "review_done_date": null,
+    "weak_points": [
+      "굿노트 손필기 생략 (코드 직구현 풀이)",
+      "작성일 필터링 기준은 게시글(B.CREATED_DATE)이고 출력 및 1차 정렬 기준은 댓글(R.CREATED_DATE)이며, 두 테이블에 동일 컬럼명(BOARD_ID, WRITER_ID, CREATED_DATE)이 존재하므로 반드시 테이블 별칭을 명시해야 함."
+    ]
   }
 ]
