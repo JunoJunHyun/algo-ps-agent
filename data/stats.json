@@ -245,5 +245,24 @@
       "굿노트 손필기 생략 (코드 직구현 풀이)",
       "작성일 필터링 기준은 게시글(B.CREATED_DATE)이고 출력 및 1차 정렬 기준은 댓글(R.CREATED_DATE)이며, 두 테이블에 동일 컬럼명(BOARD_ID, WRITER_ID, CREATED_DATE)이 존재하므로 반드시 테이블 별칭을 명시해야 함."
     ]
+  },
+  {
+    "problem_id": "133025",
+    "title": "과일로만든아이스크림고르기",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/133025",
+    "language": "SQL",
+    "category": "SELECT",
+    "level": "Lv.1",
+    "comment": "JOIN 후 조건 필터링 및 정렬",
+    "md_path": "sql/SELECT/과일로만든아이스크림고르기_133025_sql.md",
+    "solved_date": "2026-12-09",
+    "assisted": false,
+    "review_status": "self_solved",
+    "review_due": null,
+    "review_done_date": null,
+    "weak_points": [
+      "굿노트 손필기 생략 (코드 직구현 풀이)",
+      "문제 조건이 '3,000보다 높으면서'이므로 이상(>=)이 아닌 초과(>) 연산자를 사용해야 하며, 두 테이블 모두에 FLAVOR 컬럼이 존재하므로 SELECT 절에 테이블 별칭(F.FLAVOR)을 명시해야 함."
+    ]
   }
 ]

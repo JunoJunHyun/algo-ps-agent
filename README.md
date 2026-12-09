@@ -6,9 +6,9 @@
 
 ## 📊 학습 현황 & AI 취약점 진단
 
-- **총 해결 문제:** `13문제` (`C++` 5 · `Python` 5 · `SQL` 3)
-- **유형별 분포:** `Implementation` 6 · `SELECT` 3 · `String` 2 · `Brute_Force` 2
-- **현재 취약 영역 TOP 2:** **C++-Implementation** (8pt), **SQL-SELECT** (6pt)
+- **총 해결 문제:** `14문제` (`C++` 5 · `Python` 5 · `SQL` 4)
+- **유형별 분포:** `Implementation` 6 · `SELECT` 4 · `String` 2 · `Brute_Force` 2
+- **현재 취약 영역 TOP 2:** **C++-Implementation** (8pt), **SQL-SELECT** (8pt)
 - **마지막 동기화:** `2026-12-09`
 
 ### ⏰ 3일 주기 백지 재풀이 알리미
@@ -20,6 +20,7 @@
 
 | 언어 | 유형 | 난이도 | 문제 | 상세 리뷰 | 핵심 한 줄 요약 (Comment) | 푼 날짜 | 복습 상태 |
 | :---: | :--- | :---: | :--- | :---: | :--- | :---: | :---: |
+| SQL | SELECT | Lv.1 | [과일로만든아이스크림고르기](https://school.programmers.co.kr/learn/courses/30/lessons/133025) | [리뷰](./sql/SELECT/과일로만든아이스크림고르기_133025_sql.md) | JOIN 후 조건 필터링 및 정렬 | 2026-12-09 | 🟢 완료 |
 | SQL | SELECT | Lv.1 | [조건에부합하는중고거래댓글조회하기](https://school.programmers.co.kr/learn/courses/30/lessons/164673) | [리뷰](./sql/SELECT/조건에부합하는중고거래댓글조회하기_164673_sql.md) | JOIN 및 날짜 포맷 조건 조회 | 2026-12-08 | 🟢 완료 |
 | C++ | Implementation | Lv.1 | [추억점수](https://school.programmers.co.kr/learn/courses/30/lessons/176963) | [리뷰](./solutions/Implementation/추억점수_176963_cpp.md) | 해시맵 점수 매핑 및 사진별 합산 | 2026-12-07 | 🟢 완료 |
 | C++ | Implementation | Lv.1 | [가장많이받은선물](https://school.programmers.co.kr/learn/courses/30/lessons/258712) | [리뷰](./solutions/Implementation/가장많이받은선물_258712_cpp.md) | 2차원 배열 선물 지수 시뮬레이션 | 2026-12-06 | 🟢 완료 |
