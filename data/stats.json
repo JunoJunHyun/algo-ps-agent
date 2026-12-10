@@ -264,5 +264,24 @@
       "굿노트 손필기 생략 (코드 직구현 풀이)",
       "문제 조건이 '3,000보다 높으면서'이므로 이상(>=)이 아닌 초과(>) 연산자를 사용해야 하며, 두 테이블 모두에 FLAVOR 컬럼이 존재하므로 SELECT 절에 테이블 별칭(F.FLAVOR)을 명시해야 함."
     ]
+  },
+  {
+    "problem_id": "250125",
+    "title": "이웃한칸",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/250125",
+    "language": "C++",
+    "category": "Implementation",
+    "level": "Lv.1",
+    "comment": "4방향 델타 탐색 인접 칸 비교",
+    "md_path": "solutions/Implementation/이웃한칸_250125_cpp.md",
+    "solved_date": "2026-12-10",
+    "assisted": false,
+    "review_status": "self_solved",
+    "review_due": null,
+    "review_done_date": null,
+    "weak_points": [
+      "굿노트 손필기 생략 (코드 직구현 풀이)",
+      "격자 경계 밖 인덱스 접근(Out of Bounds)을 방지하기 위해 배열 참조(board[h_check][w_check])보다 범위 조건 검사를 먼저 수행해야 함."
+    ]
   }
 ]
