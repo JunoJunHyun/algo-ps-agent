@@ -6,9 +6,9 @@
 
 ## 📊 학습 현황 & AI 취약점 진단
 
-- **총 해결 문제:** `17문제` (`C++` 7 · `Python` 5 · `SQL` 5)
-- **유형별 분포:** `Implementation` 8 · `SELECT` 5 · `String` 2 · `Brute_Force` 2
-- **현재 취약 영역 TOP 2:** **C++-Implementation** (12pt), **SQL-SELECT** (10pt)
+- **총 해결 문제:** `18문제` (`C++` 8 · `Python` 5 · `SQL` 5)
+- **유형별 분포:** `Implementation` 9 · `SELECT` 5 · `String` 2 · `Brute_Force` 2
+- **현재 취약 영역 TOP 2:** **C++-Implementation** (14pt), **SQL-SELECT** (10pt)
 - **마지막 동기화:** `2026-12-11`
 
 ### ⏰ 3일 주기 백지 재풀이 알리미
@@ -20,6 +20,7 @@
 
 | 언어 | 유형 | 난이도 | 문제 | 상세 리뷰 | 핵심 한 줄 요약 (Comment) | 푼 날짜 | 복습 상태 |
 | :---: | :--- | :---: | :--- | :---: | :--- | :---: | :---: |
+| C++ | Implementation | Lv.1 | [내적](https://school.programmers.co.kr/learn/courses/30/lessons/70128) | [리뷰](./solutions/Implementation/내적_70128_cpp.md) | 두 배열 원소 곱 누적합 계산 | 2026-12-11 | 🟢 완료 |
 | SQL | SELECT | Lv.1 | [상위n개레코드](https://school.programmers.co.kr/learn/courses/30/lessons/59405) | [리뷰](./sql/SELECT/상위n개레코드_59405_sql.md) | 보호 시작일 정렬 후 LIMIT 1 | 2026-12-11 | 🟢 완료 |
 | C++ | Implementation | Lv.1 | [로또의최고순위와최저순위](https://school.programmers.co.kr/learn/courses/30/lessons/77484) | [리뷰](./solutions/Implementation/로또의최고순위와최저순위_77484_cpp.md) | 0 개수와 일치 수 기반 순위 계산 | 2026-12-11 | 🟢 완료 |
 | C++ | Implementation | Lv.1 | [이웃한칸](https://school.programmers.co.kr/learn/courses/30/lessons/250125) | [리뷰](./solutions/Implementation/이웃한칸_250125_cpp.md) | 4방향 델타 탐색 인접 칸 비교 | 2026-12-10 | 🟢 완료 |

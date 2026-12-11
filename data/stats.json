@@ -321,5 +321,24 @@
       "굿노트 손필기 생략 (코드 직구현 풀이)",
       "NAME 컬럼이 NULL 허용(TRUE) 속성이므로 일반 환경에서는 결측치나 동률 입소 시간 처리를 고려해야 하나, 본 문제는 최초 입소 동물이 유일한 경우만 주어져 LIMIT 1로 정확히 단일 결과를 반환함."
     ]
+  },
+  {
+    "problem_id": "70128",
+    "title": "내적",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/70128",
+    "language": "C++",
+    "category": "Implementation",
+    "level": "Lv.1",
+    "comment": "두 배열 원소 곱 누적합 계산",
+    "md_path": "solutions/Implementation/내적_70128_cpp.md",
+    "solved_date": "2026-12-11",
+    "assisted": false,
+    "review_status": "self_solved",
+    "review_due": null,
+    "review_done_date": null,
+    "weak_points": [
+      "굿노트 손필기 생략 (코드 직구현 풀이)",
+      "배열 최대 길이 1,000에 원소 절댓값 최대 1,000을 곱해 모두 더해도 최댓값이 10^9이므로 32비트 int 범위(약 2.14×10^9) 내에서 오버플로우 없이 O(N)에 처리됨."
+    ]
   }
 ]
