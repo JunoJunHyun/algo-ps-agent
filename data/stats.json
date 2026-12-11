@@ -302,5 +302,24 @@
       "굿노트 손필기 생략 (코드 직구현 풀이)",
       "일치 개수가 0개 또는 1개일 때 모두 6등(낙첨)으로 처리해야 하므로 단순 7 - count가 아닌 min(6, 7 - count) 경계 처리를 적용함."
     ]
+  },
+  {
+    "problem_id": "59405",
+    "title": "상위n개레코드",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/59405",
+    "language": "SQL",
+    "category": "SELECT",
+    "level": "Lv.1",
+    "comment": "보호 시작일 정렬 후 LIMIT 1",
+    "md_path": "sql/SELECT/상위n개레코드_59405_sql.md",
+    "solved_date": "2026-12-11",
+    "assisted": false,
+    "review_status": "self_solved",
+    "review_due": null,
+    "review_done_date": null,
+    "weak_points": [
+      "굿노트 손필기 생략 (코드 직구현 풀이)",
+      "NAME 컬럼이 NULL 허용(TRUE) 속성이므로 일반 환경에서는 결측치나 동률 입소 시간 처리를 고려해야 하나, 본 문제는 최초 입소 동물이 유일한 경우만 주어져 LIMIT 1로 정확히 단일 결과를 반환함."
+    ]
   }
 ]
