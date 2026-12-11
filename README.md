@@ -6,9 +6,9 @@
 
 ## 📊 학습 현황 & AI 취약점 진단
 
-- **총 해결 문제:** `15문제` (`C++` 6 · `Python` 5 · `SQL` 4)
-- **유형별 분포:** `Implementation` 7 · `SELECT` 4 · `String` 2 · `Brute_Force` 2
-- **현재 취약 영역 TOP 2:** **C++-Implementation** (10pt), **SQL-SELECT** (8pt)
+- **총 해결 문제:** `16문제` (`C++` 7 · `Python` 5 · `SQL` 4)
+- **유형별 분포:** `Implementation` 8 · `SELECT` 4 · `String` 2 · `Brute_Force` 2
+- **현재 취약 영역 TOP 2:** **C++-Implementation** (12pt), **SQL-SELECT** (8pt)
 - **마지막 동기화:** `2026-12-11`
 
 ### ⏰ 3일 주기 백지 재풀이 알리미
@@ -20,6 +20,7 @@
 
 | 언어 | 유형 | 난이도 | 문제 | 상세 리뷰 | 핵심 한 줄 요약 (Comment) | 푼 날짜 | 복습 상태 |
 | :---: | :--- | :---: | :--- | :---: | :--- | :---: | :---: |
+| C++ | Implementation | Lv.1 | [로또의최고순위와최저순위](https://school.programmers.co.kr/learn/courses/30/lessons/77484) | [리뷰](./solutions/Implementation/로또의최고순위와최저순위_77484_cpp.md) | 0 개수와 일치 수 기반 순위 계산 | 2026-12-11 | 🟢 완료 |
 | C++ | Implementation | Lv.1 | [이웃한칸](https://school.programmers.co.kr/learn/courses/30/lessons/250125) | [리뷰](./solutions/Implementation/이웃한칸_250125_cpp.md) | 4방향 델타 탐색 인접 칸 비교 | 2026-12-10 | 🟢 완료 |
 | SQL | SELECT | Lv.1 | [과일로만든아이스크림고르기](https://school.programmers.co.kr/learn/courses/30/lessons/133025) | [리뷰](./sql/SELECT/과일로만든아이스크림고르기_133025_sql.md) | JOIN 후 조건 필터링 및 정렬 | 2026-12-09 | 🟢 완료 |
 | SQL | SELECT | Lv.1 | [조건에부합하는중고거래댓글조회하기](https://school.programmers.co.kr/learn/courses/30/lessons/164673) | [리뷰](./sql/SELECT/조건에부합하는중고거래댓글조회하기_164673_sql.md) | JOIN 및 날짜 포맷 조건 조회 | 2026-12-08 | 🟢 완료 |

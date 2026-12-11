@@ -283,5 +283,24 @@
       "굿노트 손필기 생략 (코드 직구현 풀이)",
       "격자 경계 밖 인덱스 접근(Out of Bounds)을 방지하기 위해 배열 참조(board[h_check][w_check])보다 범위 조건 검사를 먼저 수행해야 함."
     ]
+  },
+  {
+    "problem_id": "77484",
+    "title": "로또의최고순위와최저순위",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/77484",
+    "language": "C++",
+    "category": "Implementation",
+    "level": "Lv.1",
+    "comment": "0 개수와 일치 수 기반 순위 계산",
+    "md_path": "solutions/Implementation/로또의최고순위와최저순위_77484_cpp.md",
+    "solved_date": "2026-12-11",
+    "assisted": false,
+    "review_status": "self_solved",
+    "review_due": null,
+    "review_done_date": null,
+    "weak_points": [
+      "굿노트 손필기 생략 (코드 직구현 풀이)",
+      "일치 개수가 0개 또는 1개일 때 모두 6등(낙첨)으로 처리해야 하므로 단순 7 - count가 아닌 min(6, 7 - count) 경계 처리를 적용함."
+    ]
   }
 ]
