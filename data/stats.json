@@ -340,5 +340,24 @@
       "굿노트 손필기 생략 (코드 직구현 풀이)",
       "배열 최대 길이 1,000에 원소 절댓값 최대 1,000을 곱해 모두 더해도 최댓값이 10^9이므로 32비트 int 범위(약 2.14×10^9) 내에서 오버플로우 없이 O(N)에 처리됨."
     ]
+  },
+  {
+    "problem_id": "59407",
+    "title": "이름이있는동물의아이디",
+    "url": "https://school.programmers.co.kr/learn/courses/30/lessons/59407",
+    "language": "SQL",
+    "category": "SELECT",
+    "level": "Lv.1",
+    "comment": "IS NOT NULL 조건 필터링",
+    "md_path": "sql/SELECT/이름이있는동물의아이디_59407_sql.md",
+    "solved_date": "2026-12-14",
+    "assisted": false,
+    "review_status": "self_solved",
+    "review_due": null,
+    "review_done_date": null,
+    "weak_points": [
+      "굿노트 손필기 생략 (코드 직구현 풀이)",
+      "SQL에서 NULL 여부는 비교 연산자(= NULL, != NULL)로 판별할 수 없으므로 반드시 IS NOT NULL 연산자를 사용해야 함."
+    ]
   }
 ]
