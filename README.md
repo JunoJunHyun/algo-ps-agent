@@ -6,10 +6,10 @@
 
 ## 📊 학습 현황 & AI 취약점 진단
 
-- **총 해결 문제:** `20문제` (`C++` 9 · `SQL` 6 · `Python` 5)
-- **유형별 분포:** `Implementation` 9 · `SELECT` 6 · `Brute_Force` 3 · `String` 2
-- **현재 취약 영역 TOP 2:** **C++-Implementation** (14pt), **SQL-SELECT** (12pt)
-- **마지막 동기화:** `2026-12-17`
+- **총 해결 문제:** `21문제` (`C++` 9 · `SQL` 7 · `Python` 5)
+- **유형별 분포:** `Implementation` 9 · `SELECT` 7 · `Brute_Force` 3 · `String` 2
+- **현재 취약 영역 TOP 2:** **C++-Implementation** (14pt), **SQL-SELECT** (14pt)
+- **마지막 동기화:** `2026-12-18`
 
 ### ⏰ 3일 주기 백지 재풀이 알리미
 - 🎉 현재 밀린 복습 대기가 없습니다.
@@ -20,6 +20,7 @@
 
 | 언어 | 유형 | 난이도 | 문제 | 상세 리뷰 | 핵심 한 줄 요약 (Comment) | 푼 날짜 | 복습 상태 |
 | :---: | :--- | :---: | :--- | :---: | :--- | :---: | :---: |
+| SQL | SELECT | Lv.1 | [어린동물찾기](https://school.programmers.co.kr/learn/courses/30/lessons/59037) | [리뷰](./sql/SELECT/어린동물찾기_59037_sql.md) | Aged 제외 조건 조회 및 정렬 | 2026-12-18 | 🟢 완료 |
 | C++ | Brute_Force | Lv.1 | [두개뽑아서더하기](https://school.programmers.co.kr/learn/courses/30/lessons/68644) | [리뷰](./solutions/Brute_Force/두개뽑아서더하기_68644_cpp.md) | set으로 두 수의 합 중복 제거 | 2026-12-17 | 🟢 완료 |
 | SQL | SELECT | Lv.1 | [이름이있는동물의아이디](https://school.programmers.co.kr/learn/courses/30/lessons/59407) | [리뷰](./sql/SELECT/이름이있는동물의아이디_59407_sql.md) | IS NOT NULL 조건 필터링 | 2026-12-14 | 🟢 완료 |
 | C++ | Implementation | Lv.1 | [내적](https://school.programmers.co.kr/learn/courses/30/lessons/70128) | [리뷰](./solutions/Implementation/내적_70128_cpp.md) | 두 배열 원소 곱 누적합 계산 | 2026-12-11 | 🟢 완료 |
