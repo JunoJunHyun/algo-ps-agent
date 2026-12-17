@@ -6,8 +6,8 @@
 
 ## 📊 학습 현황 & AI 취약점 진단
 
-- **총 해결 문제:** `19문제` (`C++` 8 · `SQL` 6 · `Python` 5)
-- **유형별 분포:** `Implementation` 9 · `SELECT` 6 · `String` 2 · `Brute_Force` 2
+- **총 해결 문제:** `20문제` (`C++` 9 · `SQL` 6 · `Python` 5)
+- **유형별 분포:** `Implementation` 9 · `SELECT` 6 · `Brute_Force` 3 · `String` 2
 - **현재 취약 영역 TOP 2:** **C++-Implementation** (14pt), **SQL-SELECT** (12pt)
 - **마지막 동기화:** `2026-12-17`
 
@@ -20,6 +20,7 @@
 
 | 언어 | 유형 | 난이도 | 문제 | 상세 리뷰 | 핵심 한 줄 요약 (Comment) | 푼 날짜 | 복습 상태 |
 | :---: | :--- | :---: | :--- | :---: | :--- | :---: | :---: |
+| C++ | Brute_Force | Lv.1 | [두개뽑아서더하기](https://school.programmers.co.kr/learn/courses/30/lessons/68644) | [리뷰](./solutions/Brute_Force/두개뽑아서더하기_68644_cpp.md) | set으로 두 수의 합 중복 제거 | 2026-12-17 | 🟢 완료 |
 | SQL | SELECT | Lv.1 | [이름이있는동물의아이디](https://school.programmers.co.kr/learn/courses/30/lessons/59407) | [리뷰](./sql/SELECT/이름이있는동물의아이디_59407_sql.md) | IS NOT NULL 조건 필터링 | 2026-12-14 | 🟢 완료 |
 | C++ | Implementation | Lv.1 | [내적](https://school.programmers.co.kr/learn/courses/30/lessons/70128) | [리뷰](./solutions/Implementation/내적_70128_cpp.md) | 두 배열 원소 곱 누적합 계산 | 2026-12-11 | 🟢 완료 |
 | SQL | SELECT | Lv.1 | [상위n개레코드](https://school.programmers.co.kr/learn/courses/30/lessons/59405) | [리뷰](./sql/SELECT/상위n개레코드_59405_sql.md) | 보호 시작일 정렬 후 LIMIT 1 | 2026-12-11 | 🟢 완료 |
